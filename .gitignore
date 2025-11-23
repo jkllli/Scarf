@@ -1,0 +1,10 @@
+.vscode/
+build/
+.vs/
+CMakeSettings.json
+
+amber-result/
+amber-data/arm32/
+amber-data/armthumb/
+x86-sok/artifact_eval/table_7/testsuite/
+tmp/
